@@ -5,10 +5,10 @@
 Summary:	Miniature XML development library
 Name:		mxml
 Version:	4.0.4
-Release:	1
+Release:	2
 License:	LGPLv2+
 Group:		System/Libraries
-URL:		https://www.minixml.org/
+URL:		https://www.msweet.org/mxml/
 Source0:	https://github.com/michaelrsweet/mxml/releases/download/v%{version}/%{name}-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
