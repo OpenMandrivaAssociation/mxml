@@ -5,7 +5,7 @@
 Summary:	Miniature XML development library
 Name:		mxml
 Version:	4.0.4
-Release:	2
+Release:	3
 License:	LGPLv2+
 Group:		System/Libraries
 URL:		https://www.msweet.org/mxml/
@@ -68,6 +68,8 @@ Group:		Development/C
 Provides:	libmxml-devel = %{version}-%{release}
 Provides:	%{name}-devel = %{version}-%{release}
 Obsoletes: %mklibname -d mxml 1
+# The unversioned .so is only a symlink to the shared library.
+Requires:	%{libname} = %{EVRD}
 
 %description -n	%develname
 This package contains the static mxml library and its header files.
